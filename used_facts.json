@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Watchtower for the Frontier",
+    "context": "The H. B. Ailman House is an ornate Victorian mansion in Silver City, New Mexico, built by a wealthy silver mining magnate. It is a local landmark that eventually transitioned from a private residence to city hall, a firehouse, and eventually a museum.",
+    "eventTitle": "H. B. Ailman House",
+    "description": "The house features a prominent, multi-story square turret that wasn't just for Victorian aesthetic appeal; Ailman specifically used it as a high-altitude observation post to scan the horizon for incoming Apache raiding parties.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/H._B._Ailman_House",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/H.B._Ailman_House_1.jpg/330px-H.B._Ailman_House_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-11-28"
+  },
+  {
     "headline": "KLIA's High-Speed Superpower",
     "context": "The Express Rail Link is a high-speed private railway connecting Kuala Lumpur's city center with the main international airport, 57 kilometers away. It operates two distinct services: a non-stop express line and a local commuter variant.",
     "eventTitle": "Express Rail Link",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Greatwood%2C_Sugar_Land%2C_Texas",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/FortBend_County_Greatwood.svg/330px-FortBend_County_Greatwood.svg.png",
     "generatedDate": "2026-07-26"
-  },
-  {
-    "headline": "Lava's Airborne Sculptures",
-    "context": "Agglomerate is a volcanic rock formed by the accumulation of large, coarse fragments ejected during an eruption. These fragments are primarily 'volcanic bombs,' which are chunks of magma that were still liquid when launched into the sky.",
-    "eventTitle": "Agglomerate",
-    "description": "These volcanic bombs act like aerodynamic projectiles; as they spin through the air while cooling, their viscous, molten state forces them to naturally morph into spindle, ribbon, or even amoeboid shapes before they crash back to earth, effectively sculpting themselves mid-flight.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Agglomerate",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Agglomerate.jpg/330px-Agglomerate.jpg",
-    "generatedDate": "2026-07-25"
   }
 ]
