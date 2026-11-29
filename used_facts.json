@@ -1,5 +1,14 @@
 [
   {
+    "headline": "America's Heavyweight Naval Leap",
+    "context": "The Delaware-class battleships were the United States Navy's second generation of dreadnoughts, designed to break previous size limitations to create more powerful warships. These two massive vessels marked a significant shift in American naval engineering by prioritizing heavy armament and structural efficiency.",
+    "eventTitle": "Delaware-class battleship",
+    "description": "These ships were the first in the U.S. Navy to jump past the 20,000-ton mark, but designers were so obsessive about efficiency that they actually experimented with burning oil alongside coal, effectively creating hybrid-fuel monsters that paved the way for modern naval power.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Delaware-class_battleship",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/USS_North_Dakota_BB-29.jpg/330px-USS_North_Dakota_BB-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-11-29"
+  },
+  {
     "headline": "Watchtower for the Frontier",
     "context": "The H. B. Ailman House is an ornate Victorian mansion in Silver City, New Mexico, built by a wealthy silver mining magnate. It is a local landmark that eventually transitioned from a private residence to city hall, a firehouse, and eventually a museum.",
     "eventTitle": "H. B. Ailman House",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/SemaConnect",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/SemaConnectlogo.png/330px-SemaConnectlogo.png",
     "generatedDate": "2026-07-27"
-  },
-  {
-    "headline": "Hidden Golf Course Kingdom",
-    "context": "Greatwood is a sprawling master-planned community nestled in the city of Sugar Land, Texas. It serves as a residential suburb that was formally integrated into the larger city structure relatively recently.",
-    "eventTitle": "Greatwood, Sugar Land, Texas",
-    "description": "The neighborhood was built directly upon the footprint of a historic, large-scale sugar plantation, meaning its modern suburban cul-de-sacs are literally sitting on top of the expansive agricultural fields that once fueled the regional sugar industry.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Greatwood%2C_Sugar_Land%2C_Texas",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/FortBend_County_Greatwood.svg/330px-FortBend_County_Greatwood.svg.png",
-    "generatedDate": "2026-07-26"
   }
 ]

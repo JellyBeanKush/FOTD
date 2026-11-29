@@ -1,9 +1,9 @@
 {
-  "headline": "Watchtower for the Frontier",
-  "context": "The H. B. Ailman House is an ornate Victorian mansion in Silver City, New Mexico, built by a wealthy silver mining magnate. It is a local landmark that eventually transitioned from a private residence to city hall, a firehouse, and eventually a museum.",
-  "eventTitle": "H. B. Ailman House",
-  "description": "The house features a prominent, multi-story square turret that wasn't just for Victorian aesthetic appeal; Ailman specifically used it as a high-altitude observation post to scan the horizon for incoming Apache raiding parties.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/H._B._Ailman_House",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/H.B._Ailman_House_1.jpg/330px-H.B._Ailman_House_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-11-28"
+  "headline": "America's Heavyweight Naval Leap",
+  "context": "The Delaware-class battleships were the United States Navy's second generation of dreadnoughts, designed to break previous size limitations to create more powerful warships. These two massive vessels marked a significant shift in American naval engineering by prioritizing heavy armament and structural efficiency.",
+  "eventTitle": "Delaware-class battleship",
+  "description": "These ships were the first in the U.S. Navy to jump past the 20,000-ton mark, but designers were so obsessive about efficiency that they actually experimented with burning oil alongside coal, effectively creating hybrid-fuel monsters that paved the way for modern naval power.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Delaware-class_battleship",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/USS_North_Dakota_BB-29.jpg/330px-USS_North_Dakota_BB-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-11-29"
 }
