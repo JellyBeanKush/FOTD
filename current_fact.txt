@@ -1,9 +1,9 @@
 {
-  "headline": "America's Heavyweight Naval Leap",
-  "context": "The Delaware-class battleships were the United States Navy's second generation of dreadnoughts, designed to break previous size limitations to create more powerful warships. These two massive vessels marked a significant shift in American naval engineering by prioritizing heavy armament and structural efficiency.",
-  "eventTitle": "Delaware-class battleship",
-  "description": "These ships were the first in the U.S. Navy to jump past the 20,000-ton mark, but designers were so obsessive about efficiency that they actually experimented with burning oil alongside coal, effectively creating hybrid-fuel monsters that paved the way for modern naval power.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Delaware-class_battleship",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/USS_North_Dakota_BB-29.jpg/330px-USS_North_Dakota_BB-29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-11-29"
+  "headline": "Mauritania's First Modern Architect",
+  "context": "Moktar Ould Daddah was the founding father and first president of Mauritania, a vast desert nation in Northwest Africa. He led the country through its transition from a French colonial territory to a sovereign state.",
+  "eventTitle": "Moktar Ould Daddah",
+  "description": "In an incredible move of nation-building, Daddah chose the site for the country's new capital, Nouakchott, when it was nothing more than a tiny, nameless colonial outpost consisting of a single fort and a handful of nomadic tents.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Moktar_Ould_Daddah",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Moktar_Ould_Daddah.jpg/330px-Moktar_Ould_Daddah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-11-30"
 }

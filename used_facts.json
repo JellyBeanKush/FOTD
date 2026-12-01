@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Mauritania's First Modern Architect",
+    "context": "Moktar Ould Daddah was the founding father and first president of Mauritania, a vast desert nation in Northwest Africa. He led the country through its transition from a French colonial territory to a sovereign state.",
+    "eventTitle": "Moktar Ould Daddah",
+    "description": "In an incredible move of nation-building, Daddah chose the site for the country's new capital, Nouakchott, when it was nothing more than a tiny, nameless colonial outpost consisting of a single fort and a handful of nomadic tents.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moktar_Ould_Daddah",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Moktar_Ould_Daddah.jpg/330px-Moktar_Ould_Daddah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-11-30"
+  },
+  {
     "headline": "America's Heavyweight Naval Leap",
     "context": "The Delaware-class battleships were the United States Navy's second generation of dreadnoughts, designed to break previous size limitations to create more powerful warships. These two massive vessels marked a significant shift in American naval engineering by prioritizing heavy armament and structural efficiency.",
     "eventTitle": "Delaware-class battleship",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Kiltullagh_Church",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kiltulla_001_2_1.jpg/330px-Kiltulla_001_2_1.jpg",
     "generatedDate": "2026-07-28"
-  },
-  {
-    "headline": "Powering the Electric Shift",
-    "context": "SemaConnect was a Maryland-based company that manufactured hardware and software for charging electric vehicles. They were widely known for installing extensive charging networks at commercial office buildings and residential complexes.",
-    "eventTitle": "SemaConnect",
-    "description": "Before they were swallowed by Blink Charging, SemaConnect held a unique distinction: they were one of the first companies to actually patent a specialized design for a smart electric vehicle charging station that could communicate directly with utility smart grids.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/SemaConnect",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/SemaConnectlogo.png/330px-SemaConnectlogo.png",
-    "generatedDate": "2026-07-27"
   }
 ]
