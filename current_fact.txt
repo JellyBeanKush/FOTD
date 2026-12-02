@@ -1,9 +1,9 @@
 {
-  "headline": "Mauritania's First Modern Architect",
-  "context": "Moktar Ould Daddah was the founding father and first president of Mauritania, a vast desert nation in Northwest Africa. He led the country through its transition from a French colonial territory to a sovereign state.",
-  "eventTitle": "Moktar Ould Daddah",
-  "description": "In an incredible move of nation-building, Daddah chose the site for the country's new capital, Nouakchott, when it was nothing more than a tiny, nameless colonial outpost consisting of a single fort and a handful of nomadic tents.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Moktar_Ould_Daddah",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Moktar_Ould_Daddah.jpg/330px-Moktar_Ould_Daddah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-11-30"
+  "headline": "Hockey's Olympic Conflict",
+  "context": "The National Hockey League All-Star Game is an annual exhibition showcasing the league's top talent in a exhibition setting, with the 2027 edition hosted by the New York Islanders at UBS Arena.",
+  "eventTitle": "2027 National Hockey League All-Star Game",
+  "description": "This showcase was actually forced into a delay because the league prioritized sending their elite players to compete in the Winter Olympics. It marks a rare instance where international global glory completely pushed the professional exhibition off the original calendar.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2027_National_Hockey_League_All-Star_Game",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/NHL_All_Star_Game_2027_Logo.png/330px-NHL_All_Star_Game_2027_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-02"
 }

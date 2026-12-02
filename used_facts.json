@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Hockey's Olympic Conflict",
+    "context": "The National Hockey League All-Star Game is an annual exhibition showcasing the league's top talent in a exhibition setting, with the 2027 edition hosted by the New York Islanders at UBS Arena.",
+    "eventTitle": "2027 National Hockey League All-Star Game",
+    "description": "This showcase was actually forced into a delay because the league prioritized sending their elite players to compete in the Winter Olympics. It marks a rare instance where international global glory completely pushed the professional exhibition off the original calendar.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2027_National_Hockey_League_All-Star_Game",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/NHL_All_Star_Game_2027_Logo.png/330px-NHL_All_Star_Game_2027_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-02"
+  },
+  {
     "headline": "Mauritania's First Modern Architect",
     "context": "Moktar Ould Daddah was the founding father and first president of Mauritania, a vast desert nation in Northwest Africa. He led the country through its transition from a French colonial territory to a sovereign state.",
     "eventTitle": "Moktar Ould Daddah",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Jing_An_Kerry_Centre",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/201907_Jing_An_Kerry_Centre_%28cropped%29.jpg/330px-201907_Jing_An_Kerry_Centre_%28cropped%29.jpg",
     "generatedDate": "2026-07-29"
-  },
-  {
-    "headline": "Ancient Pagan Secrets Buried",
-    "context": "Kiltullagh Church is an ancient, secluded archaeological site in County Roscommon, Ireland, that served as a place of spiritual transition for centuries.",
-    "eventTitle": "Kiltullagh Church",
-    "description": "Archaeologists discovered that the site wasn't just a Christian foundation; it was built directly over a pagan sanctuary, showing that ancient worshippers were actively repurposing the same sacred ground for their ritual burials long before the church ever appeared.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Kiltullagh_Church",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kiltulla_001_2_1.jpg/330px-Kiltulla_001_2_1.jpg",
-    "generatedDate": "2026-07-28"
   }
 ]
