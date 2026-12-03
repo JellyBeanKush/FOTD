@@ -1,9 +1,9 @@
 {
-  "headline": "Hockey's Olympic Conflict",
-  "context": "The National Hockey League All-Star Game is an annual exhibition showcasing the league's top talent in a exhibition setting, with the 2027 edition hosted by the New York Islanders at UBS Arena.",
-  "eventTitle": "2027 National Hockey League All-Star Game",
-  "description": "This showcase was actually forced into a delay because the league prioritized sending their elite players to compete in the Winter Olympics. It marks a rare instance where international global glory completely pushed the professional exhibition off the original calendar.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/2027_National_Hockey_League_All-Star_Game",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/NHL_All_Star_Game_2027_Logo.png/330px-NHL_All_Star_Game_2027_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-02"
+  "headline": "The Prosecutor’s Great Epiphany",
+  "context": "John Kaplan was a high-powered Stanford law professor and former federal prosecutor who specialized in the intersection of criminal law and social policy.",
+  "eventTitle": "John Kaplan (law professor)",
+  "description": "Initially a staunch drug hawk, Kaplan set out to write a book scientifically justifying marijuana prohibition. However, his own research so thoroughly debunked his biases that he flipped entirely, becoming one of the first major legal voices to demand legalization.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/John_Kaplan_(law_professor)",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/John_Kaplan_lecturing_on_stage_with_hands_in_pockets_at_Stanford_University.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "generatedDate": "2026-12-03"
 }
