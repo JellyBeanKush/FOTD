@@ -1,9 +1,9 @@
 {
-  "headline": "The Prosecutor’s Great Epiphany",
-  "context": "John Kaplan was a high-powered Stanford law professor and former federal prosecutor who specialized in the intersection of criminal law and social policy.",
-  "eventTitle": "John Kaplan (law professor)",
-  "description": "Initially a staunch drug hawk, Kaplan set out to write a book scientifically justifying marijuana prohibition. However, his own research so thoroughly debunked his biases that he flipped entirely, becoming one of the first major legal voices to demand legalization.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/John_Kaplan_(law_professor)",
-  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/John_Kaplan_lecturing_on_stage_with_hands_in_pockets_at_Stanford_University.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "generatedDate": "2026-12-03"
+  "headline": "Shapes That Defy Separation",
+  "context": "A connected space is a mathematical concept in topology describing a shape or region that cannot be broken into two separate, non-overlapping pieces without leaving any gaps. It essentially captures the idea of a space being 'in one piece' regardless of how you bend or stretch it.",
+  "eventTitle": "Connected space",
+  "description": "The 'Topologist's Sine Curve' is a connected space that is so bizarre it defies intuition. Despite being connected, it cannot be traversed by a continuous path, meaning you can't actually draw it with a pencil without lifting it.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Connected_space",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Simply_connected%2C_connected%2C_and_non-connected_spaces.svg/330px-Simply_connected%2C_connected%2C_and_non-connected_spaces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-04"
 }
