@@ -1,9 +1,9 @@
 {
-  "headline": "Shapes That Defy Separation",
-  "context": "A connected space is a mathematical concept in topology describing a shape or region that cannot be broken into two separate, non-overlapping pieces without leaving any gaps. It essentially captures the idea of a space being 'in one piece' regardless of how you bend or stretch it.",
-  "eventTitle": "Connected space",
-  "description": "The 'Topologist's Sine Curve' is a connected space that is so bizarre it defies intuition. Despite being connected, it cannot be traversed by a continuous path, meaning you can't actually draw it with a pencil without lifting it.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Connected_space",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Simply_connected%2C_connected%2C_and_non-connected_spaces.svg/330px-Simply_connected%2C_connected%2C_and_non-connected_spaces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-04"
+  "headline": "The Bond Phone Revolution",
+  "context": "The Sony Ericsson K800i was a flagship mobile phone marketed for its advanced digital camera capabilities under the Sony Cyber-shot brand. It served as a premium bridge device, blending high-end photography hardware with standard cellular mobile connectivity.",
+  "eventTitle": "Sony Ericsson K800i",
+  "description": "This phone became an international icon of espionage because it was James Bond’s official device in 'Casino Royale.' Its 'BestPic' feature allowed users to capture nine rapid-fire images with one click, a feature that was years ahead of most contemporary mobile hardware.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sony_Ericsson_K800i",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/K800i-front.jpg/330px-K800i-front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-05"
 }
