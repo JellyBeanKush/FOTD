@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Forest's Electric Jelly Antlers",
+    "context": "Calocera viscosa, commonly known as yellow stagshorn, is a striking, bright orange fungus that sprouts from decaying conifer wood in forests across North America and the UK. Despite its coral-like appearance, it belongs to the jelly fungi group, giving it a rubbery, gelatinous texture.",
+    "eventTitle": "Calocera viscosa",
+    "description": "While it looks like a delicate coral reef, this fungus is actually so tough that if you dry it out, it shrivels to almost nothing, but will instantly swell back to its original shape and size the moment it gets rained on again.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calocera_viscosa",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2025-11-04_D500-1620_Achim-Lammerts_Calocera-viscosa.jpg/330px-2025-11-04_D500-1620_Achim-Lammerts_Calocera-viscosa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-06"
+  },
+  {
     "headline": "The Bond Phone Revolution",
     "context": "The Sony Ericsson K800i was a flagship mobile phone marketed for its advanced digital camera capabilities under the Sony Cyber-shot brand. It served as a premium bridge device, blending high-end photography hardware with standard cellular mobile connectivity.",
     "eventTitle": "Sony Ericsson K800i",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Axillary_sheath",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Gray523.png/330px-Gray523.png",
     "generatedDate": "2026-08-02"
-  },
-  {
-    "headline": "Tennessee's Italianate Hidden Gem",
-    "context": "The John M. Rorex House is a historic residence located in Maryville, Tennessee, recognized for its distinct Italianate architectural style. Originally built for a local farmer, it remains a preserved landmark of the region's domestic history.",
-    "eventTitle": "John M. Rorex House",
-    "description": "While many historic homes were leveled for suburban sprawl, this house survived partly due to the Kimbrough family, who maintained the structure long after the original farming lifestyle vanished from the rapidly developing Maryville landscape.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/John_M._Rorex_House",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/John_M._Rorex_House.JPG/330px-John_M._Rorex_House.JPG",
-    "generatedDate": "2026-08-01"
   }
 ]
