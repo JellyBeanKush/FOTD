@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Banks, Bricks, and Betrayal",
+    "context": "Banca Intesa was a massive Italian financial group based in Milan, created to unite several historic regional banks. It eventually became one of the dominant forces in European finance.",
+    "eventTitle": "Banca Intesa",
+    "description": "It emerged from a bank involved in one of history's most bizarre scandals. Its predecessor's chairman was discovered swinging from a London bridge with his pockets full of bricks, exposing secret ties between the Vatican, the Mafia, and Italian finance.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banca_Intesa",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Milan_Cariplo.jpg/330px-Milan_Cariplo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-07"
+  },
+  {
     "headline": "Forest's Electric Jelly Antlers",
     "context": "Calocera viscosa, commonly known as yellow stagshorn, is a striking, bright orange fungus that sprouts from decaying conifer wood in forests across North America and the UK. Despite its coral-like appearance, it belongs to the jelly fungi group, giving it a rubbery, gelatinous texture.",
     "eventTitle": "Calocera viscosa",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Angelica_hendersonii",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/J20160527-0027%E2%80%94Angelica_hendersonii%E2%80%94RPBG_%2827389479966%29.jpg/330px-J20160527-0027%E2%80%94Angelica_hendersonii%E2%80%94RPBG_%2827389479966%29.jpg",
     "generatedDate": "2026-08-03"
-  },
-  {
-    "headline": "Your Arm's Secret Tunnel",
-    "context": "The axillary sheath is a tough, fibrous sleeve located deep in your armpit that bundles your main artery and major nerves together. It acts as a protective highway, guiding these vital structures from your neck directly into your arm.",
-    "eventTitle": "Axillary sheath",
-    "description": "It’s actually a direct architectural continuation of the neck's fascia. Because of this, doctors can inject anesthetics into this sheath to 'block' the entire bundle, effectively numbing your entire arm through a single needle prick in the shoulder region.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Axillary_sheath",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Gray523.png/330px-Gray523.png",
-    "generatedDate": "2026-08-02"
   }
 ]
