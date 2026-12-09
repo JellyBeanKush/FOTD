@@ -1,5 +1,14 @@
 [
   {
+    "headline": "LA's Ghost Architecture Guardian",
+    "context": "The Society for the Preservation of Downtown Los Angeles is a non-profit group dedicated to protecting historic landmarks and ensuring new urban development respects the architectural heritage of LA’s Historic Core.",
+    "eventTitle": "Society for the Preservation of Downtown Los Angeles",
+    "description": "They act as a watchdog for LA’s 'lost' history, effectively preventing modern skyscrapers from erasing the aesthetic soul of the city’s oldest districts, turning what could have been generic parking lots into preserved, cultural treasures.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Society_for_the_Preservation_of_Downtown_Los_Angeles",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/97/Society_for_the_Preservation_of_Downtown_Los_Angeles_Logo.png/330px-Society_for_the_Preservation_of_Downtown_Los_Angeles_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-08"
+  },
+  {
     "headline": "Banks, Bricks, and Betrayal",
     "context": "Banca Intesa was a massive Italian financial group based in Milan, created to unite several historic regional banks. It eventually became one of the dominant forces in European finance.",
     "eventTitle": "Banca Intesa",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Aoimori_Park",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Aoimori_Park.jpg/330px-Aoimori_Park.jpg",
     "generatedDate": "2026-08-04"
-  },
-  {
-    "headline": "Coastal Giant's Woolly Secret",
-    "context": "Angelica hendersonii, or Henderson’s angelica, is a towering perennial herb that thrives along the rugged Pacific coastline from Washington down to central California. It is easily identified by its impressive height and distinctive leaves that hide a fuzzy, white underside.",
-    "eventTitle": "Angelica hendersonii",
-    "description": "While most plants strive for sleekness, this species is evolutionarily obsessed with fluff; its entire inflorescence and leaf undersides are covered in a thick, woolly texture that acts as a natural coastal insulation against harsh salt-spray winds.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Angelica_hendersonii",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/J20160527-0027%E2%80%94Angelica_hendersonii%E2%80%94RPBG_%2827389479966%29.jpg/330px-J20160527-0027%E2%80%94Angelica_hendersonii%E2%80%94RPBG_%2827389479966%29.jpg",
-    "generatedDate": "2026-08-03"
   }
 ]
