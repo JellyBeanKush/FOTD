@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Kharkiv's Gothic Hidden Gem",
+    "context": "The Cathedral of the Assumption of the Blessed Virgin Mary is a striking neo-Gothic Catholic church located on Gogol Street in Kharkiv, Ukraine. It serves as the primary seat for the Roman Catholic Diocese in this eastern region.",
+    "eventTitle": "Cathedral of the Assumption of the Blessed Virgin Mary, Kharkiv",
+    "description": "While it serves as a house of prayer, the building spent decades as a motion picture studio and a storage space for the state archive, completely stripped of its religious function before returning to the faithful.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Assumption_of_the_Blessed_Virgin_Mary%2C_Kharkiv",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Katedra_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Pann_P1510068.jpg/330px-Katedra_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Pann_P1510068.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-09"
+  },
+  {
     "headline": "LA's Ghost Architecture Guardian",
     "context": "The Society for the Preservation of Downtown Los Angeles is a non-profit group dedicated to protecting historic landmarks and ensuring new urban development respects the architectural heritage of LA’s Historic Core.",
     "eventTitle": "Society for the Preservation of Downtown Los Angeles",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_Society_for_the_Encouragement_of_the_Arts",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Obshchestvo_pooshchreniya_khudozhestv_S.-Petersburg_1912.jpg/330px-Obshchestvo_pooshchreniya_khudozhestv_S.-Petersburg_1912.jpg",
     "generatedDate": "2026-08-05"
-  },
-  {
-    "headline": "Road Trip Final Destination",
-    "context": "Aoimori Park is a central urban green space located in Aomori City, Japan, serving as a peaceful retreat in the heart of the prefectural capital.",
-    "eventTitle": "Aoimori Park",
-    "description": "This park serves as the literal dead-end for two of Japan’s most significant highways, National Route 4 and National Route 7. Travelers cross the entire country only to find their epic road trip officially concludes inside this quiet city garden.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Aoimori_Park",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Aoimori_Park.jpg/330px-Aoimori_Park.jpg",
-    "generatedDate": "2026-08-04"
   }
 ]

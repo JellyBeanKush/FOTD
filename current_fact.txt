@@ -1,9 +1,9 @@
 {
-  "headline": "LA's Ghost Architecture Guardian",
-  "context": "The Society for the Preservation of Downtown Los Angeles is a non-profit group dedicated to protecting historic landmarks and ensuring new urban development respects the architectural heritage of LA’s Historic Core.",
-  "eventTitle": "Society for the Preservation of Downtown Los Angeles",
-  "description": "They act as a watchdog for LA’s 'lost' history, effectively preventing modern skyscrapers from erasing the aesthetic soul of the city’s oldest districts, turning what could have been generic parking lots into preserved, cultural treasures.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Society_for_the_Preservation_of_Downtown_Los_Angeles",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/97/Society_for_the_Preservation_of_Downtown_Los_Angeles_Logo.png/330px-Society_for_the_Preservation_of_Downtown_Los_Angeles_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-08"
+  "headline": "Kharkiv's Gothic Hidden Gem",
+  "context": "The Cathedral of the Assumption of the Blessed Virgin Mary is a striking neo-Gothic Catholic church located on Gogol Street in Kharkiv, Ukraine. It serves as the primary seat for the Roman Catholic Diocese in this eastern region.",
+  "eventTitle": "Cathedral of the Assumption of the Blessed Virgin Mary, Kharkiv",
+  "description": "While it serves as a house of prayer, the building spent decades as a motion picture studio and a storage space for the state archive, completely stripped of its religious function before returning to the faithful.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Assumption_of_the_Blessed_Virgin_Mary%2C_Kharkiv",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Katedra_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Pann_P1510068.jpg/330px-Katedra_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Pann_P1510068.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-09"
 }
