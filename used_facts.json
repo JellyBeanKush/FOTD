@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Black Dance Legacy Makers",
+    "context": "The Philadelphia Dance Company, often known as PHILADANCO!, is a renowned contemporary dance troupe based in Pennsylvania that focuses on showcasing the talents of Black dancers. They have established a massive global footprint while maintaining a deep-rooted commitment to training and performance in their home city.",
+    "eventTitle": "The Philadelphia Dance Company",
+    "description": "Founder Joan Myers Brown created the company specifically to combat the systemic exclusion of Black dancers from professional opportunities; she even successfully launched the International Association of Blacks in Dance to build a permanent, global infrastructure for dancers of color.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Philadelphia_Dance_Company",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_Philadelphia_Dance_Company.jpg/330px-The_Philadelphia_Dance_Company.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-10"
+  },
+  {
     "headline": "Kharkiv's Gothic Hidden Gem",
     "context": "The Cathedral of the Assumption of the Blessed Virgin Mary is a striking neo-Gothic Catholic church located on Gogol Street in Kharkiv, Ukraine. It serves as the primary seat for the Roman Catholic Diocese in this eastern region.",
     "eventTitle": "Cathedral of the Assumption of the Blessed Virgin Mary, Kharkiv",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/El_Capitan_(Texas)",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/El_Capitan_TX_2.JPG/330px-El_Capitan_TX_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-07"
-  },
-  {
-    "headline": "Russia's Secret Art Engine",
-    "context": "Based in Saint Petersburg, the Imperial Society for the Encouragement of the Arts was a prestigious organization dedicated to identifying and funding talented painters and sculptors across the Russian Empire.",
-    "eventTitle": "Imperial Society for the Encouragement of the Arts",
-    "description": "They didn't just write checks; they operated a massive, covert distribution network that mass-produced affordable art prints, effectively turning Russian peasantry into the world's most unlikely collectors of fine art masterpieces.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Imperial_Society_for_the_Encouragement_of_the_Arts",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Obshchestvo_pooshchreniya_khudozhestv_S.-Petersburg_1912.jpg/330px-Obshchestvo_pooshchreniya_khudozhestv_S.-Petersburg_1912.jpg",
-    "generatedDate": "2026-08-05"
   }
 ]
