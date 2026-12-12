@@ -1,5 +1,14 @@
 [
   {
+    "headline": "The Mystery Fighter Jet",
+    "context": "The HESA Azarakhsh is a light, twin-engine jet fighter produced in Iran by the Iran Aircraft Manufacturing Industrial Company. It is widely considered by international analysts to be a reverse-engineered and modified version of the American Northrop F-5.",
+    "eventTitle": "HESA Azarakhsh",
+    "description": "While Iran maintains it is a unique domestic achievement, aviation experts point out that the cockpit layout and airframe dimensions are nearly identical to the F-5—leading some to jokingly suggest the jet is essentially a high-stakes game of aeronautical 'Ship of Theseus'.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/HESA_Azarakhsh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/An_IRIAF_HESA_Azarakhsh_in_Vahdati_Airbase_Air_Show.JPG/330px-An_IRIAF_HESA_Azarakhsh_in_Vahdati_Airbase_Air_Show.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-12"
+  },
+  {
     "headline": "Black Dance Legacy Makers",
     "context": "The Philadelphia Dance Company, often known as PHILADANCO!, is a renowned contemporary dance troupe based in Pennsylvania that focuses on showcasing the talents of Black dancers. They have established a massive global footprint while maintaining a deep-rooted commitment to training and performance in their home city.",
     "eventTitle": "The Philadelphia Dance Company",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Maryna_Bardina",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%91%D0%B0%D1%80%D0%B4%D1%96%D0%BD%D0%B0_%D0%BF%D1%96%D0%B4_%D1%87%D0%B0%D1%81_%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D1%96%D1%97_%22%D0%94%D1%96%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_%D0%BF%D1%80%D0%BE_%D1%80%D0%B5%D1%84%D0%BE%D1%80%D0%BC%D0%B8._%D0%9D%D0%B0_%D1%88%D0%BB%D1%8F%D1%85%D1%83_%D0%B4%D0%BE_%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B0%22.jpg/330px-%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%91%D0%B0%D1%80%D0%B4%D1%96%D0%BD%D0%B0_%D0%BF%D1%96%D0%B4_%D1%87%D0%B0%D1%81_%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D1%96%D1%97_%22%D0%94%D1%96%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8_%D0%BF%D1%80%D0%BE_%D1%80%D0%B5%D1%84%D0%BE%D1%80%D0%BC%D0%B8._%D0%9D%D0%B0_%D1%88%D0%BB%D1%8F%D1%85%D1%83_%D0%B4%D0%BE_%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B0%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-08"
-  },
-  {
-    "headline": "Texas’s Ancient Ocean Tomb",
-    "context": "El Capitan is a massive, limestone-capped peak rising abruptly from the high desert floor in Guadalupe Mountains National Park, Texas. It serves as the striking southern anchor of the Guadalupe Mountain range.",
-    "eventTitle": "El Capitan (Texas)",
-    "description": "That iconic cliff isn't just a mountain; it is the fossilized remains of the largest Permian-era coral reef on Earth. You are literally looking at a petrified undersea graveyard that was shoved miles into the sky by tectonic forces.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/El_Capitan_(Texas)",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/El_Capitan_TX_2.JPG/330px-El_Capitan_TX_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-07"
   }
 ]

@@ -1,9 +1,9 @@
 {
-  "headline": "Black Dance Legacy Makers",
-  "context": "The Philadelphia Dance Company, often known as PHILADANCO!, is a renowned contemporary dance troupe based in Pennsylvania that focuses on showcasing the talents of Black dancers. They have established a massive global footprint while maintaining a deep-rooted commitment to training and performance in their home city.",
-  "eventTitle": "The Philadelphia Dance Company",
-  "description": "Founder Joan Myers Brown created the company specifically to combat the systemic exclusion of Black dancers from professional opportunities; she even successfully launched the International Association of Blacks in Dance to build a permanent, global infrastructure for dancers of color.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/The_Philadelphia_Dance_Company",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_Philadelphia_Dance_Company.jpg/330px-The_Philadelphia_Dance_Company.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-10"
+  "headline": "The Mystery Fighter Jet",
+  "context": "The HESA Azarakhsh is a light, twin-engine jet fighter produced in Iran by the Iran Aircraft Manufacturing Industrial Company. It is widely considered by international analysts to be a reverse-engineered and modified version of the American Northrop F-5.",
+  "eventTitle": "HESA Azarakhsh",
+  "description": "While Iran maintains it is a unique domestic achievement, aviation experts point out that the cockpit layout and airframe dimensions are nearly identical to the F-5—leading some to jokingly suggest the jet is essentially a high-stakes game of aeronautical 'Ship of Theseus'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/HESA_Azarakhsh",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/An_IRIAF_HESA_Azarakhsh_in_Vahdati_Airbase_Air_Show.JPG/330px-An_IRIAF_HESA_Azarakhsh_in_Vahdati_Airbase_Air_Show.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-12"
 }
