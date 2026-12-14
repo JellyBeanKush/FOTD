@@ -1,9 +1,9 @@
 {
-  "headline": "The Mystery Fighter Jet",
-  "context": "The HESA Azarakhsh is a light, twin-engine jet fighter produced in Iran by the Iran Aircraft Manufacturing Industrial Company. It is widely considered by international analysts to be a reverse-engineered and modified version of the American Northrop F-5.",
-  "eventTitle": "HESA Azarakhsh",
-  "description": "While Iran maintains it is a unique domestic achievement, aviation experts point out that the cockpit layout and airframe dimensions are nearly identical to the F-5—leading some to jokingly suggest the jet is essentially a high-stakes game of aeronautical 'Ship of Theseus'.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/HESA_Azarakhsh",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/An_IRIAF_HESA_Azarakhsh_in_Vahdati_Airbase_Air_Show.JPG/330px-An_IRIAF_HESA_Azarakhsh_in_Vahdati_Airbase_Air_Show.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-12"
+  "headline": "Symphonic Star-Crossed Lovers",
+  "context": "Leyli and Majnun is an acclaimed one-act ballet by Azerbaijani composer Gara Garayev, based on the legendary Persian tragic romance about two star-crossed lovers separated by societal pressures.",
+  "eventTitle": "Leyli and Majnun (ballet)",
+  "description": "Garayev famously blended traditional mugham modal music with Western symphonic structures to mirror the tragic intensity of the lovers’ tale, essentially inventing a musical language that forces the audience to experience heartbreak through pure, complex orchestral dissonance.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Leyli_and_Majnun_(ballet)",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Leyli_%26_Mejnun.jpg/330px-Leyli_%26_Mejnun.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-13"
 }
