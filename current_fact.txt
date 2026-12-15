@@ -1,9 +1,9 @@
 {
-  "headline": "Symphonic Star-Crossed Lovers",
-  "context": "Leyli and Majnun is an acclaimed one-act ballet by Azerbaijani composer Gara Garayev, based on the legendary Persian tragic romance about two star-crossed lovers separated by societal pressures.",
-  "eventTitle": "Leyli and Majnun (ballet)",
-  "description": "Garayev famously blended traditional mugham modal music with Western symphonic structures to mirror the tragic intensity of the lovers’ tale, essentially inventing a musical language that forces the audience to experience heartbreak through pure, complex orchestral dissonance.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Leyli_and_Majnun_(ballet)",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Leyli_%26_Mejnun.jpg/330px-Leyli_%26_Mejnun.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-13"
+  "headline": "The Navy's Grading Gateway",
+  "context": "The 727 Naval Air Squadron is a specialized unit of the British Royal Navy based at RNAS Yeovilton. They utilize Grob Tutor aircraft to provide fundamental pilot grading and primary flight training for aspiring military aviators.",
+  "eventTitle": "727 Naval Air Squadron",
+  "description": "Before they touch a fighter jet, prospective pilots must pass 727 Squadron's notoriously rigorous grading process, which effectively functions as a 'pilot filter.' If you can't prove your spatial aptitude in their basic trainers, your naval aviation dreams simply end here.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/727_Naval_Air_Squadron",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/8c/727_NAS_Badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "generatedDate": "2026-12-15"
 }
