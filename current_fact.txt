@@ -1,9 +1,9 @@
 {
-  "headline": "The Navy's Grading Gateway",
-  "context": "The 727 Naval Air Squadron is a specialized unit of the British Royal Navy based at RNAS Yeovilton. They utilize Grob Tutor aircraft to provide fundamental pilot grading and primary flight training for aspiring military aviators.",
-  "eventTitle": "727 Naval Air Squadron",
-  "description": "Before they touch a fighter jet, prospective pilots must pass 727 Squadron's notoriously rigorous grading process, which effectively functions as a 'pilot filter.' If you can't prove your spatial aptitude in their basic trainers, your naval aviation dreams simply end here.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/727_Naval_Air_Squadron",
-  "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/8c/727_NAS_Badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "generatedDate": "2026-12-15"
+  "headline": "The Opera Star's Legacy",
+  "context": "Fiorello Giraud was a prominent Italian operatic tenor who performed at the world's most prestigious stages throughout the late 19th century. He is best known for originating the iconic, tragic role of Canio in the premiere of Pagliacci.",
+  "eventTitle": "Fiorello Giraud",
+  "description": "While he defined the role of Canio, Giraud had a bizarre vocal quirk: he allegedly struggled with traditional pitch centers, leading to the famous anecdote that composer Ruggero Leoncavallo had to repeatedly adjust the score specifically to accommodate Giraud’s peculiar, unconventional tuning habits.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fiorello_Giraud",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Giraud_DJose.jpg/330px-Giraud_DJose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-16"
 }
