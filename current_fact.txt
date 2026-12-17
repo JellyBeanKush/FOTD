@@ -1,9 +1,9 @@
 {
-  "headline": "The Opera Star's Legacy",
-  "context": "Fiorello Giraud was a prominent Italian operatic tenor who performed at the world's most prestigious stages throughout the late 19th century. He is best known for originating the iconic, tragic role of Canio in the premiere of Pagliacci.",
-  "eventTitle": "Fiorello Giraud",
-  "description": "While he defined the role of Canio, Giraud had a bizarre vocal quirk: he allegedly struggled with traditional pitch centers, leading to the famous anecdote that composer Ruggero Leoncavallo had to repeatedly adjust the score specifically to accommodate Giraud’s peculiar, unconventional tuning habits.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Fiorello_Giraud",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Giraud_DJose.jpg/330px-Giraud_DJose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-16"
+  "headline": "Blurring Data Into Brilliance",
+  "context": "The Kolmogorov–Zurbenko filter is a sophisticated statistical tool used to smooth out noisy, chaotic data by repeatedly applying a simple moving average. It functions like an iterative filter that separates long-term trends from short-term fluctuations.",
+  "eventTitle": "Kolmogorov–Zurbenko filter",
+  "description": "Remarkably, this filter acts as a bridge to the Gaussian distribution; as you increase the number of iterations, the filter's shape mathematically converges to a normal distribution, effectively turning raw, noisy data into a perfectly smooth bell curve.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Zurbenko_filter",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/KolmogorovZurbenkoResearchShip.jpg/330px-KolmogorovZurbenkoResearchShip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-17"
 }
