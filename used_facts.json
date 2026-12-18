@@ -1,5 +1,14 @@
 [
   {
+    "headline": "A Junction of Ghosts",
+    "context": "Adorf (Vogtl) station is a quiet railway hub located in the Saxony region of Germany, once serving as a bustling interchange for regional travel. While it remains a stop for local trains, its tracks whisper stories of once-vital routes that have long since vanished.",
+    "eventTitle": "Adorf (Vogtl) station",
+    "description": "While passenger service has withered, the station remains a rare, functional anomaly where phantom trains occasionally bypass the quiet platforms, as the defunct line to Chemnitz is still technically maintained solely to handle diverted heavy freight traffic.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adorf_(Vogtl)_station",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Adorf-Bahnhof-1.jpg/330px-Adorf-Bahnhof-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-18"
+  },
+  {
     "headline": "Blurring Data Into Brilliance",
     "context": "The Kolmogorov–Zurbenko filter is a sophisticated statistical tool used to smooth out noisy, chaotic data by repeatedly applying a simple moving average. It functions like an iterative filter that separates long-term trends from short-term fluctuations.",
     "eventTitle": "Kolmogorov–Zurbenko filter",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/A_Young_Doctor's_Notebook_(TV_series)",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/95/Young-Doctors-Notebook-DVD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "generatedDate": "2026-08-13"
-  },
-  {
-    "headline": "Slatina's Hidden Concrete Giant",
-    "context": "The May 1 Stadium is a significant multi-purpose sporting venue located in Slatina, Olt County, primarily serving as the home base for the CSM Slatina football club.",
-    "eventTitle": "May 1 Stadium (Slatina)",
-    "description": "Despite its modest profile, the stadium boasts a massive 10,000-seat capacity—meaning if every resident of a small town showed up, they could almost fill the entire structure just to watch a local Romanian league match.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/May_1_Stadium_(Slatina)",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Stadionul_1_Mai_a.JPG/330px-Stadionul_1_Mai_a.JPG",
-    "generatedDate": "2026-08-12"
   }
 ]
