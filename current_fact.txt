@@ -1,9 +1,9 @@
 {
-  "headline": "A Junction of Ghosts",
-  "context": "Adorf (Vogtl) station is a quiet railway hub located in the Saxony region of Germany, once serving as a bustling interchange for regional travel. While it remains a stop for local trains, its tracks whisper stories of once-vital routes that have long since vanished.",
-  "eventTitle": "Adorf (Vogtl) station",
-  "description": "While passenger service has withered, the station remains a rare, functional anomaly where phantom trains occasionally bypass the quiet platforms, as the defunct line to Chemnitz is still technically maintained solely to handle diverted heavy freight traffic.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Adorf_(Vogtl)_station",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Adorf-Bahnhof-1.jpg/330px-Adorf-Bahnhof-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-18"
+  "headline": "The Sole Miracle Survivor",
+  "context": "Pan Am Flight 816 was a Boeing 707 departing from Tahiti, French Polynesia, headed for Los Angeles. Shortly after its nighttime takeoff from Faa'a International Airport, the plane plunged into the ocean.",
+  "eventTitle": "Pan Am Flight 816",
+  "description": "Amidst the total tragedy, one passenger remarkably survived the impact and subsequent sinking. This person holds the surreal distinction of being the only human to escape the Clipper Winged Racer, surviving the crash while 78 others tragically perished in the dark Pacific waters.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pan_Am_Flight_816",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Boeing_707-321B_Pan_Am_Freer.jpg/330px-Boeing_707-321B_Pan_Am_Freer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-19"
 }
