@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Uganda’s Hidden Primate Haven",
+    "context": "Bugoma Forest is a sprawling, biodiverse tropical rainforest located in western Uganda, positioned near the shores of Lake Albert. It serves as a vital sanctuary for a wide array of wildlife, including threatened primates and rare bird species.",
+    "eventTitle": "Bugoma Forest",
+    "description": "The forest is a secret stronghold for the rare Ugandan mangabey. These monkeys, which were only confirmed as a distinct species after being discovered within this specific forest ecosystem, have a unique vocal call that sounds remarkably like a human giggle.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bugoma_Forest",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bugoma_forest.png/330px-Bugoma_forest.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-20"
+  },
+  {
     "headline": "The Sole Miracle Survivor",
     "context": "Pan Am Flight 816 was a Boeing 707 departing from Tahiti, French Polynesia, headed for Los Angeles. Shortly after its nighttime takeoff from Faa'a International Airport, the plane plunged into the ocean.",
     "eventTitle": "Pan Am Flight 816",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Zhuoxi",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Zhuole_Bridge_from_Nanan.jpg/330px-Zhuole_Bridge_from_Nanan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-15"
-  },
-  {
-    "headline": "Alabama's Hidden Studio Secret",
-    "context": "Alabama is a legendary American country band known for bridging the gap between traditional country and pop sensibilities. 'Just Us' is their eleventh studio album, serving as a defining piece of their mid-eighties commercial dominance.",
-    "eventTitle": "Just Us (Alabama album)",
-    "description": "While the band is famous for their distinct group sound, this album features a rare track titled 'I'm Stoned,' which caused significant internal friction. It remains one of the few instances where the group leaned into such taboo lyrical territory.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Just_Us_(Alabama_album)",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/85/Alabama_-_Just_Us.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "generatedDate": "2026-08-14"
   }
 ]
