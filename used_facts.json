@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Gymnastics Beyond Gravity",
+    "context": "Vlada Nikolchenko is a decorated Ukrainian rhythmic gymnast who rose to global prominence for her precise mastery of apparatus routines, particularly with clubs.",
+    "eventTitle": "Vlada Nikolchenko",
+    "description": "Beyond her technical trophies, Nikolchenko once gained viral attention for a stunning, high-speed 'laser-like' precision performance where she manipulated clubs with such rhythmic intensity that she effectively blurred the line between athletic sport and choreographed dance.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vlada_Nikolchenko",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Vlada_Nikolchenko_Clubs_Routine.jpg/330px-Vlada_Nikolchenko_Clubs_Routine.jpg",
+    "generatedDate": "2026-12-21"
+  },
+  {
     "headline": "Uganda’s Hidden Primate Haven",
     "context": "Bugoma Forest is a sprawling, biodiverse tropical rainforest located in western Uganda, positioned near the shores of Lake Albert. It serves as a vital sanctuary for a wide array of wildlife, including threatened primates and rare bird species.",
     "eventTitle": "Bugoma Forest",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Coronach%2C_Saskatchewan",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Poplar_River_Power_Station.jpg/330px-Poplar_River_Power_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-16"
-  },
-  {
-    "headline": "Taiwan's Cloud-Piercing Township",
-    "context": "Zhuoxi is a rugged, mountainous indigenous township located in Hualien County, Taiwan, that serves as a home to the Bunun, Truku, and Seediq peoples. It is defined by its extreme elevation and its location directly across the Tropic of Cancer.",
-    "eventTitle": "Zhuoxi",
-    "description": "Because it sits so deep within the Central Mountain Range, Zhuoxi is so vertically steep that the township is actually bisected by the Tropic of Cancer, meaning you can literally walk between two different climatic zones while climbing a single mountain slope.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Zhuoxi",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Zhuole_Bridge_from_Nanan.jpg/330px-Zhuole_Bridge_from_Nanan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-15"
   }
 ]
