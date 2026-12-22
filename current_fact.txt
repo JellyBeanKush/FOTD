@@ -1,9 +1,9 @@
 {
-  "headline": "Gymnastics Beyond Gravity",
-  "context": "Vlada Nikolchenko is a decorated Ukrainian rhythmic gymnast who rose to global prominence for her precise mastery of apparatus routines, particularly with clubs.",
-  "eventTitle": "Vlada Nikolchenko",
-  "description": "Beyond her technical trophies, Nikolchenko once gained viral attention for a stunning, high-speed 'laser-like' precision performance where she manipulated clubs with such rhythmic intensity that she effectively blurred the line between athletic sport and choreographed dance.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Vlada_Nikolchenko",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Vlada_Nikolchenko_Clubs_Routine.jpg/330px-Vlada_Nikolchenko_Clubs_Routine.jpg",
-  "generatedDate": "2026-12-21"
+  "headline": "Persia's Hidden Powerhouse",
+  "context": "Anshan was a powerhouse city in the Zagros Mountains of modern-day Iran, serving as a vital center of the ancient Elamite civilization and the early Persian Empire. It remains a massive archaeological site that fundamentally shaped the rise of early Iranian power.",
+  "eventTitle": "Anshan (Persia)",
+  "description": "Cuneiform tablets found at the site reveal that Anshan was effectively a 'dynastic nursery' for the Achaemenid Empire; Cyrus the Great was technically 'King of Anshan' before he ever laid claim to being the legendary King of Persia.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Elam_Map-en.svg/330px-Elam_Map-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-22"
 }

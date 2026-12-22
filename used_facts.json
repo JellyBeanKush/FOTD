@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Persia's Hidden Powerhouse",
+    "context": "Anshan was a powerhouse city in the Zagros Mountains of modern-day Iran, serving as a vital center of the ancient Elamite civilization and the early Persian Empire. It remains a massive archaeological site that fundamentally shaped the rise of early Iranian power.",
+    "eventTitle": "Anshan (Persia)",
+    "description": "Cuneiform tablets found at the site reveal that Anshan was effectively a 'dynastic nursery' for the Achaemenid Empire; Cyrus the Great was technically 'King of Anshan' before he ever laid claim to being the legendary King of Persia.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Elam_Map-en.svg/330px-Elam_Map-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-22"
+  },
+  {
     "headline": "Gymnastics Beyond Gravity",
     "context": "Vlada Nikolchenko is a decorated Ukrainian rhythmic gymnast who rose to global prominence for her precise mastery of apparatus routines, particularly with clubs.",
     "eventTitle": "Vlada Nikolchenko",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Charles_W._Major",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Charles_W._Major.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "generatedDate": "2026-08-17"
-  },
-  {
-    "headline": "Named After A Champion",
-    "context": "Coronach is a small town located in southern Saskatchewan, Canada, just a stone's throw from the United States border. It serves as a regional hub for mining and power generation on the prairies.",
-    "eventTitle": "Coronach, Saskatchewan",
-    "description": "The town's namesake wasn't a pioneer or a politician, but a British racehorse. It was christened after a thoroughbred that dominated the English turf, cementing a permanent link between Canadian grain country and the elite world of international horse racing.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Coronach%2C_Saskatchewan",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Poplar_River_Power_Station.jpg/330px-Poplar_River_Power_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-16"
   }
 ]
