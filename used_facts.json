@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Yacht Turned War Vessel",
+    "context": "The Northern Light refers to two distinct vessels: a high-society 19th-century yacht built for a wealthy Boston merchant and a later, rugged pilot boat that navigated treacherous harbor waters.",
+    "eventTitle": "Northern Light (pilot boat)",
+    "description": "While the first Northern Light met a watery grave while chasing the California gold rush, her namesake later traded the peaceful life of guiding ships into Boston Harbor for a secret, militarized career supporting the Allied war effort.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Light_(pilot_boat)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Northern_Light_yacht.jpg/330px-Northern_Light_yacht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-23"
+  },
+  {
     "headline": "Persia's Hidden Powerhouse",
     "context": "Anshan was a powerhouse city in the Zagros Mountains of modern-day Iran, serving as a vital center of the ancient Elamite civilization and the early Persian Empire. It remains a massive archaeological site that fundamentally shaped the rise of early Iranian power.",
     "eventTitle": "Anshan (Persia)",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Anandamohan_Bose",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Anandamohan_Bose.jpg/330px-Anandamohan_Bose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-18"
-  },
-  {
-    "headline": "The Bahamian High-Jump King",
-    "context": "Charles W. Major Sr. was a legendary Bahamian track and field athlete who became a central figure in American collegiate athletics during the early twentieth century.",
-    "eventTitle": "Charles W. Major",
-    "description": "Major wasn't just a high jumper; he was a literal 'jack of all trades' who dominated the collegiate circuit by mastering pole vaulting and long jumping with equal proficiency, proving that a single athlete could realistically conquer three distinct, highly technical disciplines.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_W._Major",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Charles_W._Major.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "generatedDate": "2026-08-17"
   }
 ]
