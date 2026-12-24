@@ -1,9 +1,9 @@
 {
-  "headline": "Yacht Turned War Vessel",
-  "context": "The Northern Light refers to two distinct vessels: a high-society 19th-century yacht built for a wealthy Boston merchant and a later, rugged pilot boat that navigated treacherous harbor waters.",
-  "eventTitle": "Northern Light (pilot boat)",
-  "description": "While the first Northern Light met a watery grave while chasing the California gold rush, her namesake later traded the peaceful life of guiding ships into Boston Harbor for a secret, militarized career supporting the Allied war effort.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Light_(pilot_boat)",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Northern_Light_yacht.jpg/330px-Northern_Light_yacht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-23"
+  "headline": "Africa's Secret Elephant Cousin",
+  "context": "The short-snouted sengi is a tiny, long-nosed mammal native to the savannas and grasslands of Africa. Despite their mouse-like appearance, they are more closely related to elephants than they are to rodents.",
+  "eventTitle": "Short-snouted sengi",
+  "description": "These frantic little creatures are strictly monogamous and maintain 'high-speed highways'—cleared pathways through the brush—which they patrol constantly to escape predators. If they spot a threat, they literally drum their feet on the ground to sound an alarm.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Short-snouted_sengi",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Elephantulus_brachyrhynchus_Smith_1839.jpg/330px-Elephantulus_brachyrhynchus_Smith_1839.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-24"
 }

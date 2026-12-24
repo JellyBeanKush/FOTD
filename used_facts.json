@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Africa's Secret Elephant Cousin",
+    "context": "The short-snouted sengi is a tiny, long-nosed mammal native to the savannas and grasslands of Africa. Despite their mouse-like appearance, they are more closely related to elephants than they are to rodents.",
+    "eventTitle": "Short-snouted sengi",
+    "description": "These frantic little creatures are strictly monogamous and maintain 'high-speed highways'—cleared pathways through the brush—which they patrol constantly to escape predators. If they spot a threat, they literally drum their feet on the ground to sound an alarm.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Short-snouted_sengi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Elephantulus_brachyrhynchus_Smith_1839.jpg/330px-Elephantulus_brachyrhynchus_Smith_1839.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-24"
+  },
+  {
     "headline": "Yacht Turned War Vessel",
     "context": "The Northern Light refers to two distinct vessels: a high-society 19th-century yacht built for a wealthy Boston merchant and a later, rugged pilot boat that navigated treacherous harbor waters.",
     "eventTitle": "Northern Light (pilot boat)",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Flying_Tiger_3",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/98/FlyingTiger3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "generatedDate": "2026-08-19"
-  },
-  {
-    "headline": "Cambridge’s First Indian Wrangler",
-    "context": "Ananda Mohan Bose was a legendary Bengali polymath and activist who helped shape the early Indian political movement. Beyond his law and reform work, he was an intellectual giant who broke academic barriers across the ocean.",
-    "eventTitle": "Anandamohan Bose",
-    "description": "Before he was a political icon, he became the first Indian to achieve the rank of 'Wrangler' at Cambridge. This prestigious title was awarded only to those who mastered the highest level of mathematics in the university’s grueling tripos exam.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Anandamohan_Bose",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Anandamohan_Bose.jpg/330px-Anandamohan_Bose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-18"
   }
 ]
