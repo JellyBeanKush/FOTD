@@ -1,9 +1,9 @@
 {
-  "headline": "Indie Folk's Evolutionary Crisis",
-  "context": "The Low Anthem is an American folk band known for their multi-instrumental arrangements and raw, emotive songwriting. Their breakthrough album serves as a philosophical meditation on the jarring conflict between spiritual faith and scientific natural selection.",
-  "eventTitle": "Oh My God, Charlie Darwin",
-  "description": "To capture the album's haunting, vintage aesthetic, the band actually recorded the tracks using a series of antique microphones salvaged from abandoned radio stations, some of which were rigged to a makeshift tape machine to achieve an authentic, ghostly soundscape.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Oh_My_God%2C_Charlie_Darwin",
-  "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c3/Ohmygodcharlie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "generatedDate": "2026-12-25"
+  "headline": "Perth's Hidden Rock Fortress",
+  "context": "Statham's Quarry is an abandoned industrial site carved into the Darling Scarp in Western Australia, now nestled within the scenic trails of Gooseberry Hill National Park.",
+  "eventTitle": "Statham's Quarry",
+  "description": "While most see it as a hiking spot, it was once a prison work camp where inmates manually hammered stone. Local lore claims the sheer, vertical rock faces were specifically engineered to create a natural echo chamber that discouraged escape attempts.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Statham's_Quarry",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Stathams_9.JPG/330px-Stathams_9.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-26"
 }
