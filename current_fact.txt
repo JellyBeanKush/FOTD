@@ -1,9 +1,9 @@
 {
-  "headline": "Perth's Hidden Rock Fortress",
-  "context": "Statham's Quarry is an abandoned industrial site carved into the Darling Scarp in Western Australia, now nestled within the scenic trails of Gooseberry Hill National Park.",
-  "eventTitle": "Statham's Quarry",
-  "description": "While most see it as a hiking spot, it was once a prison work camp where inmates manually hammered stone. Local lore claims the sheer, vertical rock faces were specifically engineered to create a natural echo chamber that discouraged escape attempts.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Statham's_Quarry",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Stathams_9.JPG/330px-Stathams_9.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-26"
+  "headline": "Pop Star's Reckoning Album",
+  "context": "Lady Jesus is the debut studio album by American singer-songwriter Upsahl, released through Arista Records. It serves as an aggressive, sonic catharsis directed at a former partner.",
+  "eventTitle": "Lady Jesus",
+  "description": "Upsahl didn't just write songs to get over her breakup; she turned her ex's infidelity into a literal brand. She channeled such intense, specific rage into the tracklist that the entire album functions like a scorched-earth public breakup letter.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jesus",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/86/Lady_Jesus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "generatedDate": "2026-12-27"
 }
