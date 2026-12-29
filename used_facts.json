@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Moneyball's Final Stand",
+    "context": "The Oakland Athletics are a professional Major League Baseball team based in California, historically known for using data-driven strategies to compete against wealthier franchises. In this season, they attempted to leverage a shoestring budget to challenge for a division title.",
+    "eventTitle": "2011 Oakland Athletics season",
+    "description": "During this season, the team featured a roster that included three future superstars—Josh Donaldson, Chris Carter, and Jemile Weeks—all playing together, yet the team’s total payroll was so notoriously lean it was often outspent by individual stars on rival teams.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Oakland_Athletics_season",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Oakland_A%27s_logo.svg/330px-Oakland_A%27s_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-28"
+  },
+  {
     "headline": "Pop Star's Reckoning Album",
     "context": "Lady Jesus is the debut studio album by American singer-songwriter Upsahl, released through Arista Records. It serves as an aggressive, sonic catharsis directed at a former partner.",
     "eventTitle": "Lady Jesus",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Ezra_Wheeler",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ezra_Wheeler_%28Wisconsin_Congressman%29.jpg/330px-Ezra_Wheeler_%28Wisconsin_Congressman%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-23"
-  },
-  {
-    "headline": "Secrets of the Brotherhood",
-    "context": "The Penitentes are a semi-secret religious confraternity of Spanish-American men in New Mexico and Colorado. They formed to maintain faith traditions in remote areas often ignored by official church authorities.",
-    "eventTitle": "Penitentes (New Mexico)",
-    "description": "To seek deep spiritual purification, some members historically participated in extreme ritualistic flagellation and simulated crucifixions, performing these intense acts of devotion in isolated, private meeting houses known as moradas, often hidden far from the public eye.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Penitentes_(New_Mexico)",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Penitente_procession_viewers.jpg/330px-Penitente_procession_viewers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-22"
   }
 ]

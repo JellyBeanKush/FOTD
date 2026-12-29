@@ -1,9 +1,9 @@
 {
-  "headline": "Pop Star's Reckoning Album",
-  "context": "Lady Jesus is the debut studio album by American singer-songwriter Upsahl, released through Arista Records. It serves as an aggressive, sonic catharsis directed at a former partner.",
-  "eventTitle": "Lady Jesus",
-  "description": "Upsahl didn't just write songs to get over her breakup; she turned her ex's infidelity into a literal brand. She channeled such intense, specific rage into the tracklist that the entire album functions like a scorched-earth public breakup letter.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Lady_Jesus",
-  "imageUrl": "https://upload.wikimedia.org/wikipedia/en/8/86/Lady_Jesus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "generatedDate": "2026-12-27"
+  "headline": "Moneyball's Final Stand",
+  "context": "The Oakland Athletics are a professional Major League Baseball team based in California, historically known for using data-driven strategies to compete against wealthier franchises. In this season, they attempted to leverage a shoestring budget to challenge for a division title.",
+  "eventTitle": "2011 Oakland Athletics season",
+  "description": "During this season, the team featured a roster that included three future superstars—Josh Donaldson, Chris Carter, and Jemile Weeks—all playing together, yet the team’s total payroll was so notoriously lean it was often outspent by individual stars on rival teams.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2011_Oakland_Athletics_season",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Oakland_A%27s_logo.svg/330px-Oakland_A%27s_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-28"
 }
