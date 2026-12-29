@@ -1,9 +1,9 @@
 {
-  "headline": "Moneyball's Final Stand",
-  "context": "The Oakland Athletics are a professional Major League Baseball team based in California, historically known for using data-driven strategies to compete against wealthier franchises. In this season, they attempted to leverage a shoestring budget to challenge for a division title.",
-  "eventTitle": "2011 Oakland Athletics season",
-  "description": "During this season, the team featured a roster that included three future superstars—Josh Donaldson, Chris Carter, and Jemile Weeks—all playing together, yet the team’s total payroll was so notoriously lean it was often outspent by individual stars on rival teams.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/2011_Oakland_Athletics_season",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Oakland_A%27s_logo.svg/330px-Oakland_A%27s_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-28"
+  "headline": "A Legislative Trailblazer",
+  "context": "Harry Bronson is a long-standing Democratic attorney and member of the New York State Assembly representing parts of Rochester. He has been a pivotal figure in state politics, advocating for labor and civil rights.",
+  "eventTitle": "Harry Bronson",
+  "description": "Beyond his legislative career, Bronson is a talented pianist who once performed publicly to help secure funding for local arts initiatives, proving that he balances intense political policy work with a dedicated commitment to community-driven musical performance.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Bronson",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/HarryBronsonLaborDayParade2014.JPG/330px-HarryBronsonLaborDayParade2014.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-29"
 }
