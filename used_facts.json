@@ -1,5 +1,14 @@
 [
   {
+    "headline": "The NHL's Rat Feud",
+    "context": "Mikhail Grabovski was a tenacious Belarusian-born NHL center who played over 500 games for teams like the Montreal Canadiens, Toronto Maple Leafs, and Washington Capitals.",
+    "eventTitle": "Mikhail Grabovski",
+    "description": "After a heated playoff series, an opposing player famously accused Grabovski of biting his finger during a scrum. Grabovski denied the claims with such intensity that he eventually made a public mockery of the bizarre 'cannibal' accusation.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Grabovski",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mikhail_Grabovski_-_New_York_Islanders.jpg/330px-Mikhail_Grabovski_-_New_York_Islanders.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "generatedDate": "2026-12-30"
+  },
+  {
     "headline": "A Legislative Trailblazer",
     "context": "Harry Bronson is a long-standing Democratic attorney and member of the New York State Assembly representing parts of Rochester. He has been a pivotal figure in state politics, advocating for labor and civil rights.",
     "eventTitle": "Harry Bronson",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Mahakali",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Goddess_Mahakali_-_National_Museum%2C_Delhi.jpg/330px-Goddess_Mahakali_-_National_Museum%2C_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-25"
-  },
-  {
-    "headline": "Jupiter’s Secret Ocean Finder",
-    "context": "Margaret G. Kivelson is a legendary space physicist and planetary scientist who has spent decades unlocking the mysteries of the magnetic fields surrounding giant planets. She is a distinguished professor emeritus at UCLA, renowned for her transformative work on how magnetospheres behave in the far reaches of our solar system.",
-    "eventTitle": "Margaret G. Kivelson",
-    "description": "She didn't just study Jupiter; she fundamentally changed our understanding of the solar system by analyzing magnetic data to prove that Jupiter’s moon, Europa, hides a massive, salty liquid water ocean beneath its icy, frozen crust.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Margaret_G._Kivelson",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Margaret_Galland_Kivelson.png/330px-Margaret_Galland_Kivelson.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-24"
   }
 ]

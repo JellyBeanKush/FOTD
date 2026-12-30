@@ -1,9 +1,9 @@
 {
-  "headline": "A Legislative Trailblazer",
-  "context": "Harry Bronson is a long-standing Democratic attorney and member of the New York State Assembly representing parts of Rochester. He has been a pivotal figure in state politics, advocating for labor and civil rights.",
-  "eventTitle": "Harry Bronson",
-  "description": "Beyond his legislative career, Bronson is a talented pianist who once performed publicly to help secure funding for local arts initiatives, proving that he balances intense political policy work with a dedicated commitment to community-driven musical performance.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Bronson",
-  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/HarryBronsonLaborDayParade2014.JPG/330px-HarryBronsonLaborDayParade2014.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "generatedDate": "2026-12-29"
+  "headline": "The NHL's Rat Feud",
+  "context": "Mikhail Grabovski was a tenacious Belarusian-born NHL center who played over 500 games for teams like the Montreal Canadiens, Toronto Maple Leafs, and Washington Capitals.",
+  "eventTitle": "Mikhail Grabovski",
+  "description": "After a heated playoff series, an opposing player famously accused Grabovski of biting his finger during a scrum. Grabovski denied the claims with such intensity that he eventually made a public mockery of the bizarre 'cannibal' accusation.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mikhail_Grabovski",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mikhail_Grabovski_-_New_York_Islanders.jpg/330px-Mikhail_Grabovski_-_New_York_Islanders.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2026-12-30"
 }
