@@ -1,5 +1,14 @@
 [
   {
+    "headline": "Musical Movie Mogul Magic",
+    "context": "Enga Ooru Pattukaran is a classic 1980s Tamil romantic drama directed by musician Gangai Amaran that follows the life of a village musician. It served as a massive breakout success for actor Ramarajan, launching a legendary creative partnership between him and the director.",
+    "eventTitle": "Enga Ooru Pattukaran",
+    "description": "The director, Gangai Amaran, is the younger brother of the legendary composer Ilaiyaraaja. While the film is famous for its music, Amaran actually composed the entire soundtrack himself, proving that incredible musical talent was a deeply ingrained family trait.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Enga_Ooru_Pattukaran",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/Enga_Ooru_Pattukaran.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "generatedDate": "2026-12-31"
+  },
+  {
     "headline": "The NHL's Rat Feud",
     "context": "Mikhail Grabovski was a tenacious Belarusian-born NHL center who played over 500 games for teams like the Montreal Canadiens, Toronto Maple Leafs, and Washington Capitals.",
     "eventTitle": "Mikhail Grabovski",
@@ -889,14 +898,5 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Ayer_Itam%E2%80%93Tun_Dr_Lim_Chong_Eu_Expressway_Bypass",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Construction_of_Ayer_Itam_Tun_Dr_Lim_Chong_Eu_Expressway_Bypass%2C_2024%282%29.jpg/330px-Construction_of_Ayer_Itam_Tun_Dr_Lim_Chong_Eu_Expressway_Bypass%2C_2024%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "generatedDate": "2026-08-26"
-  },
-  {
-    "headline": "The Cosmic Time-Eater",
-    "context": "Mahakali is a powerful Hindu goddess revered as the ultimate embodiment of time, death, and transformative energy, often depicted as the supreme force behind the cycle of existence.",
-    "eventTitle": "Mahakali",
-    "description": "In some tantric traditions, Mahakali is considered so fundamental to reality that she represents the 'night' that existed before creation itself, effectively predating the gods of the standard pantheon and existing as the void from which all consciousness emerges.",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Mahakali",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Goddess_Mahakali_-_National_Museum%2C_Delhi.jpg/330px-Goddess_Mahakali_-_National_Museum%2C_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "generatedDate": "2026-08-25"
   }
 ]
