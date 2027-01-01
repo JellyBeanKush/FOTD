@@ -1,9 +1,9 @@
 {
-  "headline": "Musical Movie Mogul Magic",
-  "context": "Enga Ooru Pattukaran is a classic 1980s Tamil romantic drama directed by musician Gangai Amaran that follows the life of a village musician. It served as a massive breakout success for actor Ramarajan, launching a legendary creative partnership between him and the director.",
-  "eventTitle": "Enga Ooru Pattukaran",
-  "description": "The director, Gangai Amaran, is the younger brother of the legendary composer Ilaiyaraaja. While the film is famous for its music, Amaran actually composed the entire soundtrack himself, proving that incredible musical talent was a deeply ingrained family trait.",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Enga_Ooru_Pattukaran",
-  "imageUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/Enga_Ooru_Pattukaran.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "generatedDate": "2026-12-31"
+  "headline": "Toronto’s Hidden Historical Divide",
+  "context": "Runnymede Road is a prominent street located in the west end of Toronto, Ontario, that serves as a vital north-south artery connecting various neighborhoods.",
+  "eventTitle": "Runnymede Road",
+  "description": "The street’s name is a direct nod to the meadow in England where the Magna Carta was signed, effectively linking a quiet Canadian residential corridor to one of the most significant documents in the history of human democracy.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Runnymede_Road",
+  "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/RunnymedeMap.png/330px-RunnymedeMap.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "generatedDate": "2027-01-01"
 }
